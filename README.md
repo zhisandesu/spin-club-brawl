@@ -1,5 +1,7 @@
 # 异环大乱斗
 
+**《异环大乱斗》是基于《异环》创作的非官方同人游戏。**
+
 一场发生在玩具擂台上的 3D 派对乱斗。挥拳把对手逼到边缘，趁对方倒地，举起来往台外一抛。脚下的唱片还有一根旋转扫杆，出手之前也得看看它转到了哪儿。
 
 **[免安装网页试玩](https://zhisan.site/spin-brawl/)　·　[Windows 下载](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Setup.exe)　·　[Android 下载](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub.apk)**
