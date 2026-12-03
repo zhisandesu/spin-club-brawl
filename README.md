@@ -4,7 +4,7 @@
 
 一场发生在玩具擂台上的 3D 派对乱斗。挥拳把对手逼到边缘，趁对方倒地，举起来往台外一抛。脚下的唱片还有一根旋转扫杆，出手之前也得看看它转到了哪儿。
 
-**[免安装网页试玩](https://zhisan.site/spin-brawl/)　·　[Windows 下载](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Setup.exe)　·　[Android 下载](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub.apk)**
+**[免安装网页试玩](https://zhisan.site/spin-brawl/)　·　[Windows 免安装 ZIP](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Windows-x64.zip)　·　[Windows 安装器](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Setup.exe)　·　[Android 下载](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub.apk)**
 
 [浏览游戏展示页](https://zhisandesu.github.io/spin-club-brawl/)　·　[查看所有版本与更新说明](https://github.com/zhisandesu/spin-club-brawl/releases)
 
@@ -31,4 +31,6 @@ Windows 与 Android 安装版支持跨端好友联机。大家更新到同一正
 
 ## 安装、更新与存档
 
-下载 Windows 安装器 `SpinClub-Setup.exe` 或 Android 安装包 `SpinClub.apk`。安装后可在游戏内检查更新，在同一设备上覆盖安装新版会继承存档。要手动备份或迁移进度，可打开「设置 → 存档管理」导出，再在目标设备导入。[前往最新正式版](https://github.com/zhisandesu/spin-club-brawl/releases/latest)
+Windows 免安装版解压后双击 `SpinClub.exe` 即可启动。后续想继续使用免安装版，可以下载新版 ZIP，解压到新文件夹再运行。
+
+也可下载 Windows 安装器 `SpinClub-Setup.exe` 或 Android 安装包 `SpinClub.apk`。安装后可在游戏内检查更新，在同一设备上覆盖安装新版会继承存档。要手动备份或迁移进度，可打开「设置 → 存档管理」导出，再在目标设备导入。[前往最新正式版](https://github.com/zhisandesu/spin-club-brawl/releases/latest)
