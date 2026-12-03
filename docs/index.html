@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#211928">
+  <meta name="description" content="《异环大乱斗》游戏介绍与实机截图。网页上直接试玩，或下载 Windows、Android 版，和朋友在玩偶擂台上开一局。">
+  <meta property="og:title" content="异环大乱斗 · 游戏介绍与下载">
+  <meta property="og:description" content="看看真实的玩偶擂台，直接在网页上试玩，或和朋友跨端开房。">
+  <meta property="og:image" content="https://zhisandesu.github.io/spin-club-brawl/assets/arena.webp">
+  <meta property="og:image:alt" content="浪花唱片台上的四人实战">
+  <meta property="og:type" content="website">
+  <title>异环大乱斗 · 游戏介绍与下载</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到游戏介绍</a>
+  <header class="mast">
+    <nav class="wrap bar" aria-label="主导航">
+      <a class="brand" href="#main"><img src="assets/icon.png" width="40" height="40" alt=""><span>异环大乱斗</span></a>
+      <div class="nav-links"><a href="#screens">实机画面</a><a href="#downloads">下载安装</a><a class="repo" href="https://github.com/zhisandesu/spin-club-brawl">GitHub <span aria-hidden="true">↗</span></a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <h1 id="title">异环<span>大乱斗</span></h1>
+          <p>在旋转的唱片上站稳，挥拳、抓起对手，把对方抛下擂台。一个人挑战电脑，也能叫上朋友来一场四人玩偶乱斗。</p>
+          <div class="actions">
+            <a class="button primary" href="https://zhisan.site/spin-brawl/"><span class="play" aria-hidden="true"></span>网页试玩</a>
+            <a class="button outline" href="#downloads">下载安装包 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="home-shot">
+          <a href="assets/home.webp" aria-label="查看游戏大厅原图"><img src="assets/home.webp" width="1600" height="900" fetchpriority="high" alt="异环大乱斗正式版的游戏大厅和模式选择界面"></a>
+          <figcaption><i aria-hidden="true"></i>游戏大厅 <span>0.2.6 实机截图</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="gallery" id="screens" aria-labelledby="screens-title">
+      <div class="wrap">
+        <h2 id="screens-title">实机画面</h2>
+        <div class="gallery-layout">
+          <figure class="stage">
+            <a id="full-shot" href="assets/arena.webp" aria-label="查看当前截图原图"><img id="big-shot" src="assets/arena.webp" width="1600" height="900" alt="四名玩偶在浪花唱片台上对战" decoding="async"></a>
+            <figcaption id="shot-notes" aria-live="polite"><strong id="shot-title">浪花唱片台</strong><span id="shot-caption">四人乱斗时，记得给自己留一条绕过旋转扫杆的路。</span></figcaption>
+          </figure>
+          <div class="choices" aria-label="选择实机画面">
+            <a class="choice" href="assets/arena.webp" data-note="四人乱斗时，记得给自己留一条绕过旋转扫杆的路。" aria-current="true"><img src="assets/arena.webp" alt="四名玩偶在浪花唱片台上对战" width="1600" height="900" loading="lazy"><span>浪花唱片台</span></a>
+            <a class="choice" href="assets/roster.webp" data-note="曳尔沐擅长搬运重道具。初次上场也可以选薄荷，利用她的空中二段跳调整落点。"><img src="assets/roster.webp" alt="选角界面的曳尔沐，左侧是角色插画，右侧是对战用的玩偶模型" width="1600" height="900" loading="lazy"><span>角色选择</span></a>
+            <a class="choice" href="assets/music-box.webp" data-note="丝绒舞台会升降。跟着台面的高低变化，换个角度接近对手。"><img src="assets/music-box.webp" alt="玩偶们站在丝绒八音盒的机械舞台上" width="1440" height="810" loading="lazy"><span>丝绒八音盒</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="download" id="downloads" aria-labelledby="download-title">
+      <div class="wrap download-inner">
+        <h2 id="download-title">和朋友开一局</h2>
+        <p>Windows 和 Android 可以一起玩。更新到同一版本，在「好友联机」创建房间，把六位房号发给朋友。两人就能开局，每房最多四人。</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Setup.exe">Windows 安装包 <span aria-hidden="true">↓</span></a>
+          <a class="button outline" href="https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub.apk">Android 安装包 <span aria-hidden="true">↓</span></a>
+        </div>
+        <a class="release" href="https://github.com/zhisandesu/spin-club-brawl/releases">所有版本与更新说明 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
