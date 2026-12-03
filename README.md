@@ -8,7 +8,7 @@
 
 [浏览游戏展示页](https://zhisandesu.github.io/spin-club-brawl/)　·　[查看所有版本与更新说明](https://github.com/zhisandesu/spin-club-brawl/releases)
 
-![异环大乱斗 0.2.6 的游戏大厅与模式选择界面](docs/assets/home.webp)
+![异环大乱斗 0.2.7 的游戏大厅与模式选择界面](docs/assets/home.webp)
 
 ## 上场怎么玩
 
