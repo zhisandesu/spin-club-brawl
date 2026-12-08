@@ -4,7 +4,7 @@
 
 一场发生在玩具擂台上的 3D 派对乱斗。挥拳把对手逼到边缘，趁对方倒地，举起来往台外一抛。脚下的唱片还有一根旋转扫杆，出手之前也得看看它转到了哪儿。
 
-**[免安装网页试玩](https://zhisan.site/spin-brawl/)　·　[Windows 免安装 ZIP](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Windows-x64.zip)　·　[Windows 安装器](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Setup.exe)　·　[Android 下载](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub.apk)**
+**[上海下载站（Windows / 安卓）](https://games.zhisan.site/spin-download/)　·　[免安装网页试玩](https://zhisan.site/spin-brawl/)　·　[Windows 免安装 ZIP](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Windows-x64.zip)　·　[Windows 安装器](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub-Setup.exe)　·　[Android 下载](https://github.com/zhisandesu/spin-club-brawl/releases/latest/download/SpinClub.apk)**
 
 [浏览游戏展示页](https://zhisandesu.github.io/spin-club-brawl/)　·　[查看所有版本与更新说明](https://github.com/zhisandesu/spin-club-brawl/releases)
 
@@ -24,6 +24,8 @@
 | 曳尔沐的「潮汐搬运」让她拿着重道具也能灵活走位。初始角色薄荷则能在空中再跳一次。 | 「丝绒八音盒」的丝绒台面会升降。喜欢利用场地机关，也可以去「汽水弹簧港」试试定向弹射。 |
 
 ## 和朋友开房
+
+3.0.1 支持选地图和角色，两名玩家可以并肩迎战电脑，也可以各带电脑队友对抗。联机和自定义对局结算可以获得金币。
 
 Windows 与 Android 安装版支持跨端好友联机。大家更新到同一正式版后，一人在「好友联机」中创建房间，把六位房号发给朋友。朋友点「加入房间」并输入房号，两人就能开局，每间房最多四人。
 
